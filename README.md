@@ -16,4 +16,4 @@ Instead of using hardcoded keys (`Input.GetKey`), this script uses Unity's Input
 4. Adjust the `speed` value in the Unity Inspector.
 
 ---
-*Developed by Youssef - Future Technical Artist & Game Dev CEO.*
+*Developed by Youssef Lfakir - Future Technical Artist & Game Dev CEO.*
